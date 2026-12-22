@@ -1,0 +1,37 @@
+[
+  {
+    "function": "measure",
+    "check": "test accuracy",
+    "value": 0.9301,
+    "limit": 0.95,
+    "result": "review"
+  },
+  {
+    "function": "measure",
+    "check": "flip rate under noise",
+    "value": 0.021,
+    "limit": 0.02,
+    "result": "review"
+  },
+  {
+    "function": "manage",
+    "check": "train minus test accuracy",
+    "value": 0.0699,
+    "limit": 0.03,
+    "result": "review"
+  },
+  {
+    "function": "map",
+    "check": "top feature share",
+    "value": 0.1748,
+    "limit": 0.3,
+    "result": "pass"
+  },
+  {
+    "function": "govern",
+    "check": "rows in test set",
+    "value": 143.0,
+    "limit": 500.0,
+    "result": "review"
+  }
+]

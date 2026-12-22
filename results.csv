@@ -1,0 +1,6 @@
+function,check,value,limit,result
+measure,test accuracy,0.9301,0.95,review
+measure,flip rate under noise,0.021,0.02,review
+manage,train minus test accuracy,0.0699,0.03,review
+map,top feature share,0.1748,0.3,pass
+govern,rows in test set,143.0,500.0,review
